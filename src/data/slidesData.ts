@@ -1,11 +1,16 @@
+import deliveryBoxImg from '../assets/images/delivery_box_sneaker_1796987141743.jpg';
+import juliaStoryImg from '../assets/images/julia_runner_story_1796987141771.jpg';
+import loyaltyHappyImg from '../assets/images/loyalty_happy_customer_1796987142450.jpg';
+import sacAgentImg from '../assets/images/sac_support_agent_1796987143001.jpg';
+import sneakerHeroImg from '../assets/images/sneaker_hero_studio_1796987141328.jpg';
 import { QuestionConfig, QuestionId, SlideMeta } from '../types/presentation';
 
 export const PRESENTATION_IMAGES = {
-  sneakerHero: '/src/assets/images/sneaker_hero_studio_1796987141328.jpg',
-  juliaStory: '/src/assets/images/julia_runner_story_1796987141771.jpg',
-  deliveryBox: '/src/assets/images/delivery_box_sneaker_1796987141743.jpg',
-  sacAgent: '/src/assets/images/sac_support_agent_1796987143001.jpg',
-  loyaltyHappy: '/src/assets/images/loyalty_happy_customer_1796987142450.jpg',
+  sneakerHero: sneakerHeroImg,
+  juliaStory: juliaStoryImg,
+  deliveryBox: deliveryBoxImg,
+  sacAgent: sacAgentImg,
+  loyaltyHappy: loyaltyHappyImg,
 } as const;
 
 export const SLIDES: SlideMeta[] = [

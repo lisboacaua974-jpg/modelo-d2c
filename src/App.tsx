@@ -156,6 +156,8 @@ export default function App() {
             onRestartPresentation={handleRestartPresentation}
           />
         );
+      default:
+        return <HomeSlide onNext={handleNext} />;
     }
   };
 

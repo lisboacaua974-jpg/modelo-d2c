@@ -29,9 +29,9 @@ export function MediaFrame({
           className={imgClassName}
         />
       ) : (
-        <div className="w-full h-full min-h-[200px] flex flex-col items-center justify-center gap-3 p-6 bg-gradient-to-br from-[#241242] to-[#140826] text-center">
-          <ImageOff className="w-8 h-8 text-[#C4B5FD]" aria-hidden="true" />
-          <p className="text-sm font-medium text-[#DDD6FE] max-w-xs">{alt}</p>
+        <div className="w-full h-full min-h-full flex flex-col items-center justify-center gap-2 p-3 bg-gradient-to-br from-[#241242] to-[#140826] text-center">
+          <ImageOff className="w-6 h-6 text-[#C4B5FD] shrink-0" aria-hidden="true" />
+          <p className="text-xs font-medium text-[#DDD6FE] max-w-xs line-clamp-2">{alt}</p>
         </div>
       )}
       {caption && (
