@@ -17,7 +17,7 @@ export function HomeSlide({ onNext }: IntroSlideProps) {
         </div>
 
         <h1 className="font-display font-extrabold text-4xl sm:text-5xl xl:text-6xl tracking-tight text-white leading-[1.08] text-balance">
-          OPERAÇÃO: COMPRA DIRETA
+          CONEXÃO DIRETA
         </h1>
 
         <p className="font-display font-semibold text-xl sm:text-2xl text-[#C4B5FD] text-balance">

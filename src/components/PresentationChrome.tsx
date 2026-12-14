@@ -33,7 +33,7 @@ export function PresentationHeader({
           onClick={() => onGoToSlide(0)}
           className="font-display font-bold text-base md:text-lg tracking-tight text-white hover:text-[#C4B5FD] transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#FF6B4A]"
         >
-          Operação Compra Direta
+          Conexão Direta · D2C
         </button>
 
         {/* Zone 2: Concise single-line section links */}

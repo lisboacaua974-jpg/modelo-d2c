@@ -18,7 +18,7 @@ export const SLIDES: SlideMeta[] = [
     id: 'home',
     index: 0,
     shortLabel: 'Início',
-    title: 'Operação: Compra Direta',
+    title: 'Conexão Direta · D2C',
     sectionLabel: 'Abertura',
   },
   {

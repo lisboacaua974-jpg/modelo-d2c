@@ -82,7 +82,7 @@ export function FinalResultSlide({ votes, onRestartPresentation }: FinalResultSl
       {/* Main Quote Headline */}
       <div className="p-7 sm:p-10 rounded-2xl bg-gradient-to-br from-[#271547] to-[#1B0D33] border border-[#C4B5FD]/30 text-center flex flex-col items-center gap-4">
         <span className="text-xs sm:text-sm font-semibold tracking-wider text-[#FF6B4A]">
-          Conclusão da Operação: Compra Direta
+          Conclusão · Direct to Consumer (D2C)
         </span>
         <blockquote className="font-display font-extrabold text-2xl sm:text-4xl lg:text-[2.6rem] leading-tight text-white max-w-4xl text-balance">
           &ldquo;Uma boa venda não termina quando o cliente paga. Ela termina quando ele fica
